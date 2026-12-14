@@ -1,100 +1,100 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-14",
   "source": "api.github.com",
   "repos": {
     "antvis/G6": {
-      "stars": 12416,
-      "forks": 1656,
+      "stars": 12427,
+      "forks": 1658,
       "license": "MIT",
       "archived": false,
       "language": "TypeScript",
-      "pushedAt": "2026-12-04",
+      "pushedAt": "2026-12-14",
       "homepage": "https://g6.antv.antgroup.com/"
     },
     "apache/echarts": {
-      "stars": 67894,
-      "forks": 19870,
+      "stars": 67946,
+      "forks": 19886,
       "license": "Apache-2.0",
       "archived": false,
       "language": "TypeScript",
-      "pushedAt": "2026-12-05",
+      "pushedAt": "2026-12-10",
       "homepage": "https://echarts.apache.org"
     },
     "apify/crawlee": {
-      "stars": 26698,
-      "forks": 1803,
+      "stars": 26763,
+      "forks": 1811,
       "license": "Apache-2.0",
       "archived": false,
       "language": "TypeScript",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://crawlee.dev"
     },
     "bardsoftware/ganttproject": {
-      "stars": 1132,
-      "forks": 359,
+      "stars": 1134,
+      "forks": 361,
       "license": "GPL-3.0",
       "archived": false,
       "language": "Java",
-      "pushedAt": "2026-12-06",
+      "pushedAt": "2026-12-13",
       "homepage": "http://ganttproject.biz"
     },
     "camelot-dev/camelot": {
       "stars": 3864,
-      "forks": 554,
+      "forks": 557,
       "license": "MIT",
       "archived": false,
       "language": "Python",
-      "pushedAt": "2026-12-06",
+      "pushedAt": "2026-12-14",
       "homepage": "https://camelot-py.readthedocs.io"
     },
     "CesiumGS/cesium": {
-      "stars": 16024,
-      "forks": 3908,
+      "stars": 16049,
+      "forks": 3917,
       "license": "Apache-2.0",
       "archived": false,
       "language": "JavaScript",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://cesium.com/cesiumjs/"
     },
     "docling-project/docling": {
-      "stars": 71570,
-      "forks": 5550,
+      "stars": 71958,
+      "forks": 5620,
       "license": "MIT",
       "archived": false,
       "language": "Python",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://docling-project.github.io/docling"
     },
     "dream-num/univer": {
-      "stars": 32561,
-      "forks": 2853,
+      "stars": 32646,
+      "forks": 2848,
       "license": "Apache-2.0",
       "archived": false,
       "language": "TypeScript",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://univer.ai"
     },
     "ekzhu/datasketch": {
-      "stars": 2990,
-      "forks": 334,
+      "stars": 2998,
+      "forks": 338,
       "license": "MIT",
       "archived": false,
       "language": "Python",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-12",
       "homepage": "https://ekzhu.github.io/datasketch"
     },
     "FreeCAD/FreeCAD": {
-      "stars": 36235,
-      "forks": 6528,
+      "stars": 36557,
+      "forks": 6591,
       "license": "LGPL-2.1",
       "archived": false,
       "language": "C++",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://www.freecad.org"
     },
     "fxsjy/jieba": {
-      "stars": 35267,
-      "forks": 6667,
+      "stars": 35270,
+      "forks": 6666,
       "license": "MIT",
       "archived": false,
       "language": "Python",
@@ -102,8 +102,8 @@
       "homepage": null
     },
     "guanzhi/GmSSL": {
-      "stars": 6194,
-      "forks": 1831,
+      "stars": 6196,
+      "forks": 1833,
       "license": "Apache-2.0",
       "archived": false,
       "language": "C",
@@ -111,35 +111,35 @@
       "homepage": "http://gmssl.org"
     },
     "hankcs/HanLP": {
-      "stars": 36559,
-      "forks": 10859,
+      "stars": 36556,
+      "forks": 10848,
       "license": "Apache-2.0",
       "archived": false,
       "language": "Python",
-      "pushedAt": "2026-11-07",
-      "homepage": "https://hanlp.hankcs.com/"
+      "pushedAt": "2026-12-12",
+      "homepage": "https://hanlp.hankcs.com/en/"
     },
     "IfcOpenShell/IfcOpenShell": {
-      "stars": 3028,
-      "forks": 1029,
+      "stars": 3066,
+      "forks": 1045,
       "license": "LGPL-3.0",
       "archived": false,
       "language": "C++",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": null
     },
     "infiniflow/ragflow": {
-      "stars": 95268,
-      "forks": 11541,
+      "stars": 95542,
+      "forks": 11609,
       "license": "Apache-2.0",
       "archived": false,
       "language": "Go",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://ragflow.io"
     },
     "jsvine/pdfplumber": {
-      "stars": 10955,
-      "forks": 967,
+      "stars": 10970,
+      "forks": 970,
       "license": "MIT",
       "archived": false,
       "language": "Python",
@@ -147,53 +147,53 @@
       "homepage": null
     },
     "langgenius/dify": {
-      "stars": 162567,
-      "forks": 25685,
+      "stars": 163058,
+      "forks": 25809,
       "license": "NOASSERTION",
       "archived": false,
       "language": "Python",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://dify.ai"
     },
     "LibreCAD/LibreCAD": {
-      "stars": 6676,
-      "forks": 1419,
+      "stars": 6689,
+      "forks": 1403,
       "license": "NOASSERTION",
       "archived": false,
       "language": "C++",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "http://librecad.org/"
     },
     "microsoft/playwright": {
-      "stars": 101995,
-      "forks": 7104,
+      "stars": 102509,
+      "forks": 7178,
       "license": "Apache-2.0",
       "archived": false,
       "language": "TypeScript",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://playwright.dev"
     },
     "mozilla/pdf.js": {
-      "stars": 54252,
-      "forks": 10757,
+      "stars": 54290,
+      "forks": 10769,
       "license": "Apache-2.0",
       "archived": false,
       "language": "JavaScript",
-      "pushedAt": "2026-12-06",
+      "pushedAt": "2026-12-14",
       "homepage": "https://mozilla.github.io/pdf.js/"
     },
     "mozman/ezdxf": {
-      "stars": 1567,
-      "forks": 318,
+      "stars": 1584,
+      "forks": 332,
       "license": "MIT",
       "archived": false,
       "language": "Python",
-      "pushedAt": "2026-12-06",
+      "pushedAt": "2026-12-14",
       "homepage": "https://ezdxf.mozman.at"
     },
     "ocrmypdf/OCRmyPDF": {
-      "stars": 35506,
-      "forks": 2482,
+      "stars": 35572,
+      "forks": 2497,
       "license": "MPL-2.0",
       "archived": false,
       "language": "Python",
@@ -201,8 +201,8 @@
       "homepage": "http://ocrmypdf.readthedocs.io/"
     },
     "ONLYOFFICE/DocumentServer": {
-      "stars": 7202,
-      "forks": 1344,
+      "stars": 7216,
+      "forks": 1349,
       "license": "AGPL-3.0",
       "archived": false,
       "language": "Shell",
@@ -210,53 +210,53 @@
       "homepage": "https://www.onlyoffice.com/see-it-in-action"
     },
     "Open-Cascade-SAS/OCCT": {
-      "stars": 3256,
-      "forks": 793,
+      "stars": 3291,
+      "forks": 805,
       "license": "LGPL-2.1",
       "archived": false,
       "language": "C++",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-13",
       "homepage": "https://occt3d.com"
     },
     "open-xml-templating/docxtemplater": {
       "stars": 3661,
-      "forks": 386,
+      "forks": 388,
       "license": "NOASSERTION",
       "archived": false,
       "language": "JavaScript",
-      "pushedAt": "2026-10-15",
+      "pushedAt": "2026-12-11",
       "homepage": "https://www.docxtemplater.com"
     },
     "opendatalab/MinerU": {
-      "stars": 84831,
-      "forks": 6993,
+      "stars": 85197,
+      "forks": 7011,
       "license": "NOASSERTION",
       "archived": false,
       "language": "Python",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://opendatalab.github.io/MinerU/"
     },
     "openlayers/openlayers": {
-      "stars": 12700,
-      "forks": 3225,
+      "stars": 12702,
+      "forks": 3232,
       "license": "BSD-2-Clause",
       "archived": false,
       "language": "JavaScript",
-      "pushedAt": "2026-12-06",
+      "pushedAt": "2026-12-12",
       "homepage": "https://openlayers.org"
     },
     "opf/openproject": {
-      "stars": 18055,
-      "forks": 3895,
+      "stars": 18294,
+      "forks": 3941,
       "license": "GPL-3.0",
       "archived": false,
       "language": "Ruby",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://www.openproject.org"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 93920,
-      "forks": 11766,
+      "stars": 94441,
+      "forks": 11817,
       "license": "Apache-2.0",
       "archived": false,
       "language": "Python",
@@ -265,25 +265,25 @@
     },
     "plutext/docx4j": {
       "stars": 2389,
-      "forks": 1228,
+      "forks": 1227,
       "license": null,
       "archived": false,
       "language": "Java",
-      "pushedAt": "2026-12-06",
+      "pushedAt": "2026-12-14",
       "homepage": "https://www.docx4java.org/"
     },
     "pymupdf/PyMuPDF": {
-      "stars": 11260,
-      "forks": 863,
+      "stars": 11319,
+      "forks": 867,
       "license": "AGPL-3.0",
       "archived": false,
       "language": "Python",
-      "pushedAt": "2026-12-04",
+      "pushedAt": "2026-12-14",
       "homepage": "https://pymupdf.io/?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=about&utm_term=docs"
     },
     "python-openxml/python-docx": {
-      "stars": 5785,
-      "forks": 1350,
+      "stars": 5794,
+      "forks": 1353,
       "license": "MIT",
       "archived": false,
       "language": "Python",
@@ -291,44 +291,44 @@
       "homepage": null
     },
     "qgis/QGIS": {
-      "stars": 14954,
-      "forks": 3616,
+      "stars": 14997,
+      "forks": 3615,
       "license": "GPL-2.0",
       "archived": false,
       "language": "C++",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://qgis.org"
     },
     "qpdf/qpdf": {
-      "stars": 5646,
-      "forks": 425,
+      "stars": 5660,
+      "forks": 427,
       "license": "Apache-2.0",
       "archived": false,
       "language": "C++",
-      "pushedAt": "2026-12-05",
+      "pushedAt": "2026-12-14",
       "homepage": "https://qpdf.sourceforge.io/"
     },
     "redmine/redmine": {
-      "stars": 6106,
-      "forks": 2466,
+      "stars": 6114,
+      "forks": 2461,
       "license": "NOASSERTION",
       "archived": false,
       "language": "Ruby",
-      "pushedAt": "2026-12-06",
+      "pushedAt": "2026-12-13",
       "homepage": "https://www.redmine.org"
     },
     "run-llama/llama_index": {
-      "stars": 53177,
-      "forks": 8749,
+      "stars": 53263,
+      "forks": 8813,
       "license": "MIT",
       "archived": false,
       "language": "Python",
-      "pushedAt": "2026-12-06",
+      "pushedAt": "2026-12-14",
       "homepage": "https://developers.llamaindex.ai"
     },
     "scrapy/scrapy": {
-      "stars": 65811,
-      "forks": 12195,
+      "stars": 65889,
+      "forks": 12204,
       "license": "BSD-3-Clause",
       "archived": false,
       "language": "Python",
@@ -336,8 +336,8 @@
       "homepage": "https://scrapy.org"
     },
     "SheetJS/sheetjs": {
-      "stars": 36332,
-      "forks": 7877,
+      "stars": 36339,
+      "forks": 7872,
       "license": "Apache-2.0",
       "archived": false,
       "language": null,
@@ -346,7 +346,7 @@
     },
     "shibing624/text2vec": {
       "stars": 4969,
-      "forks": 427,
+      "forks": 428,
       "license": "Apache-2.0",
       "archived": false,
       "language": "Python",
@@ -354,43 +354,43 @@
       "homepage": "https://pypi.org/project/text2vec/"
     },
     "ThatOpen/engine_components": {
-      "stars": 773,
-      "forks": 230,
+      "stars": 783,
+      "forks": 231,
       "license": "MIT",
       "archived": false,
       "language": "TypeScript",
-      "pushedAt": "2026-11-23",
+      "pushedAt": "2026-12-08",
       "homepage": null
     },
     "Trisia/ofdrw": {
-      "stars": 1905,
-      "forks": 493,
+      "stars": 1909,
+      "forks": 494,
       "license": "MIT",
       "archived": false,
       "language": "Java",
-      "pushedAt": "2026-12-02",
+      "pushedAt": "2026-12-09",
       "homepage": "https://github.com/ofdrw/ofdrw"
     },
     "VikParuchuri/marker": {
-      "stars": 41201,
-      "forks": 2986,
+      "stars": 41263,
+      "forks": 3005,
       "license": "Apache-2.0",
       "archived": false,
       "language": "Python",
-      "pushedAt": "2026-12-04",
+      "pushedAt": "2026-12-11",
       "homepage": "https://www.datalab.to"
     },
     "mwilliamson/mammoth.js": {
-      "stars": 6358,
+      "stars": 6361,
       "forks": 667,
       "license": "BSD-2-Clause",
       "archived": false,
       "language": "JavaScript",
-      "pushedAt": "2026-12-05",
+      "pushedAt": "2026-12-13",
       "homepage": null
     },
     "buildingSMART/Certification-datasets": {
-      "stars": 377,
+      "stars": 378,
       "forks": 137,
       "license": "NOASSERTION",
       "archived": false,
@@ -399,8 +399,8 @@
       "homepage": null
     },
     "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction": {
-      "stars": 474,
-      "forks": 108,
+      "stars": 498,
+      "forks": 114,
       "license": "MIT",
       "archived": false,
       "language": "Python",
@@ -408,16 +408,16 @@
       "homepage": "https://datadrivenconstruction.io/"
     },
     "datadrivenconstruction/OpenConstructionERP": {
-      "stars": 1596,
-      "forks": 473,
+      "stars": 1650,
+      "forks": 486,
       "license": "AGPL-3.0",
       "archived": false,
       "language": "TypeScript",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://openconstructionerp.com"
     },
     "DLTech21/ofd.js": {
-      "stars": 344,
+      "stars": 346,
       "forks": 195,
       "license": "Apache-2.0",
       "archived": false,
@@ -426,8 +426,8 @@
       "homepage": null
     },
     "evolsb/claude-legal-skill": {
-      "stars": 529,
-      "forks": 71,
+      "stars": 535,
+      "forks": 72,
       "license": "MIT",
       "archived": false,
       "language": null,
@@ -435,17 +435,17 @@
       "homepage": "https://ctsheehan.com"
     },
     "FB208/OpenBidKit_Yibiao": {
-      "stars": 3448,
-      "forks": 903,
+      "stars": 3481,
+      "forks": 906,
       "license": "AGPL-3.0",
       "archived": false,
       "language": "JavaScript",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://yibiao.pro"
     },
     "fighting41love/funNLP": {
-      "stars": 84941,
-      "forks": 15292,
+      "stars": 85044,
+      "forks": 15282,
       "license": null,
       "archived": false,
       "language": "Python",
@@ -453,16 +453,16 @@
       "homepage": "https://zhuanlan.zhihu.com/yangyangfuture"
     },
     "flyfish-dev/file-viewer": {
-      "stars": 3256,
-      "forks": 331,
+      "stars": 3294,
+      "forks": 335,
       "license": "Apache-2.0",
       "archived": false,
       "language": "TypeScript",
-      "pushedAt": "2026-12-06",
+      "pushedAt": "2026-12-14",
       "homepage": "https://file-viewer.app"
     },
     "freeleepm/mini-contract": {
-      "stars": 334,
+      "stars": 335,
       "forks": 103,
       "license": null,
       "archived": false,
@@ -471,8 +471,8 @@
       "homepage": "https://s.leepm.com"
     },
     "kaifangqian/kaifangqian-base": {
-      "stars": 533,
-      "forks": 155,
+      "stars": 539,
+      "forks": 158,
       "license": "AGPL-3.0",
       "archived": false,
       "language": "Vue",
@@ -480,21 +480,21 @@
       "homepage": null
     },
     "mlightcad/cad-viewer": {
-      "stars": 1321,
-      "forks": 267,
+      "stars": 1354,
+      "forks": 268,
       "license": "MIT",
       "archived": false,
       "language": "TypeScript",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://mlightcad.com/mlightcad/"
     },
     "mlt131220/Astral3D": {
-      "stars": 2501,
-      "forks": 500,
+      "stars": 2508,
+      "forks": 502,
       "license": "Apache-2.0",
       "archived": false,
       "language": "JavaScript",
-      "pushedAt": "2026-11-16",
+      "pushedAt": "2026-12-14",
       "homepage": "https://3d.astraljs.com"
     },
     "renoyuan/easyofd": {
@@ -507,12 +507,12 @@
       "homepage": null
     },
     "ThatOpen/engine_web-ifc": {
-      "stars": 1114,
+      "stars": 1123,
       "forks": 302,
       "license": "MPL-2.0",
       "archived": false,
       "language": "TypeScript",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-14",
       "homepage": "https://thatopen.github.io/engine_web-ifc/demo"
     },
     "xavctn/img2table": {

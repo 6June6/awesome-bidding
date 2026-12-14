@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-07T12:38:21.247Z",
+  "checkedAt": "2026-12-14T18:29:04.020Z",
   "summary": {
-    "ok": 58,
+    "ok": 56,
     "blocked": 1,
     "dead": 1,
-    "unknown": 0
+    "unknown": 2
   },
   "results": {
     "antvis--g6": {
@@ -51,15 +51,15 @@
     },
     "datadrivenconstruction--ddc-skills-for-ai-agents-in-construction": {
       "url": "https://datadrivenconstruction.io/",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null
+      "status": "unknown",
+      "httpStatus": 0,
+      "error": "ETIMEDOUT"
     },
     "datadrivenconstruction--openconstructionerp": {
       "url": "https://openconstructionerp.com",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null
+      "status": "unknown",
+      "httpStatus": 0,
+      "error": "UND_ERR_CONNECT_TIMEOUT"
     },
     "dltech21--ofd-js": {
       "url": "https://github.com/DLTech21/ofd.js",
